@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "term_nb": "vikeplikt",
+    "term_en": "duty to give way",
+    "variant_en": "yield",
+    "topic": "priority",
+    "explanation_nb": "Plikten til ikke å hindre eller forstyrre den andre – ikke bare å «slippe forbi».",
+    "explanation_en": "The duty not to hinder or disturb the other road user, which is more than just letting them through.",
+    "source": "Trafikkreglene § 7"
+  },
+  {
+    "id": 2,
+    "term_nb": "forkjørsveg",
+    "term_en": "priority road",
+    "variant_en": "",
+    "topic": "priority",
+    "explanation_nb": "Veg der kryssende trafikk har vikeplikt. Gjelder fra skilt 206 til det oppheves av skilt 208, 202 eller 204.",
+    "explanation_en": "A road where crossing traffic must give way. Runs from sign 206 until it is ended by sign 208, 202 or 204.",
+    "source": "Skiltforskriften § 6"
+  },
+  {
+    "id": 3,
+    "term_nb": "høyreregelen",
+    "term_en": "the right-hand rule",
+    "variant_en": "priority to the right",
+    "topic": "priority",
+    "explanation_nb": "I et uregulert kryss har du vikeplikt for kjøretøy fra høyre.",
+    "explanation_en": "At an unregulated junction you give way to vehicles coming from the right.",
+    "source": "Trafikkreglene § 7"
+  },
+  {
+    "id": 4,
+    "term_nb": "likestilt kryss",
+    "term_en": "unregulated (equal) junction",
+    "variant_en": "uncontrolled intersection",
+    "topic": "priority",
+    "explanation_nb": "Kryss uten skilt eller lys – høyreregelen gjelder.",
+    "explanation_en": "A junction with no signs or lights, where the right-hand rule applies.",
+    "source": "Trafikkreglene § 7"
+  },
+  {
+    "id": 5,
+    "term_nb": "gangfelt",
+    "term_en": "pedestrian crossing",
+    "variant_en": "crosswalk",
+    "topic": "priority",
+    "explanation_nb": "Uten lysregulering eller politi har kjørende vikeplikt for gående som er i feltet eller på vei ut i det.",
+    "explanation_en": "Where there are no lights or police directing traffic, drivers give way to pedestrians on the crossing or on their way onto it.",
+    "source": "Trafikkreglene § 9"
+  },
+  {
+    "id": 6,
+    "term_nb": "gående",
+    "term_en": "pedestrian",
+    "variant_en": "",
+    "topic": "road users",
+    "explanation_nb": "Den som ferdes til fots. Også den som går på ski eller rulleski, regnes som gående.",
+    "explanation_en": "A person on foot. Someone on skis or roller skis also counts as a pedestrian.",
+    "source": "Trafikkreglene § 2"
+  },
+  {
+    "id": 7,
+    "term_nb": "kjørebane",
+    "term_en": "carriageway",
+    "variant_en": "roadway",
+    "topic": "the road",
+    "explanation_nb": "Den delen av vegen som er bestemt for vanlig kjøring.",
+    "explanation_en": "The part of the road meant for ordinary driving.",
+    "source": "Trafikkreglene § 1"
+  },
+  {
+    "id": 8,
+    "term_nb": "kjørefelt",
+    "term_en": "lane",
+    "variant_en": "",
+    "topic": "the road",
+    "explanation_nb": "Hvert av de langsgående feltene en kjørebane er delt i.",
+    "explanation_en": "Each of the lengthwise strips a carriageway is divided into.",
+    "source": "Trafikkreglene § 1"
+  },
+  {
+    "id": 9,
+    "term_nb": "fortau",
+    "term_en": "pavement",
+    "variant_en": "sidewalk",
+    "topic": "the road",
+    "explanation_nb": "Anlegg for gående, skilt fra kjørebanen med kantstein.",
+    "explanation_en": "An area for pedestrians, separated from the carriageway by a kerb.",
+    "source": "Trafikkreglene § 1"
+  },
+  {
+    "id": 10,
+    "term_nb": "vegskulder",
+    "term_en": "shoulder",
+    "variant_en": "hard shoulder",
+    "topic": "the road",
+    "explanation_nb": "Den delen av vegen som ligger utenfor kantlinjen.",
+    "explanation_en": "The part of the road outside the edge line.",
+    "source": "Trafikkreglene § 1"
+  },
+  {
+    "id": 11,
+    "term_nb": "midtlinje",
+    "term_en": "centre line",
+    "variant_en": "center line",
+    "topic": "road markings",
+    "explanation_nb": "Skiller møtende trafikk. Gul i Norge.",
+    "explanation_en": "Separates oncoming traffic. Yellow in Norway.",
+    "source": "Skiltforskriften § 21"
+  },
+  {
+    "id": 12,
+    "term_nb": "kantlinje",
+    "term_en": "edge line",
+    "variant_en": "",
+    "topic": "road markings",
+    "explanation_nb": "Markerer kanten av kjørebanen. Normalt hvit.",
+    "explanation_en": "Marks the edge of the carriageway. Normally white.",
+    "source": "Skiltforskriften §§ 21–22"
+  },
+  {
+    "id": 13,
+    "term_nb": "sperrelinje",
+    "term_en": "solid (barrier) line",
+    "variant_en": "",
+    "topic": "road markings",
+    "explanation_nb": "Heltrukken linje. Det er forbudt å kjøre på eller over den.",
+    "explanation_en": "A solid line. You must not drive on it or across it.",
+    "source": "Skiltforskriften § 22"
+  },
+  {
+    "id": 14,
+    "term_nb": "varsellinje",
+    "term_en": "warning line",
+    "variant_en": "",
+    "topic": "road markings",
+    "explanation_nb": "Lange streker. Gul: sikten er for kort til vanlig forbikjøring. Hvit: det er farlig å skifte felt.",
+    "explanation_en": "Long dashes. Yellow: the view ahead is too short for normal overtaking. White: changing lanes is dangerous.",
+    "source": "Skiltforskriften § 22"
+  },
+  {
+    "id": 15,
+    "term_nb": "sperreområde",
+    "term_en": "hatched area",
+    "variant_en": "painted island",
+    "topic": "road markings",
+    "explanation_nb": "Skravert område. Du må ikke kjøre på det når det er avgrenset av heltrukken linje.",
+    "explanation_en": "An area marked with stripes. You must not drive on it when it is bounded by a solid line.",
+    "source": "Skiltforskriften § 22"
+  },
+  {
+    "id": 16,
+    "term_nb": "motorveg",
+    "term_en": "motorway",
+    "variant_en": "freeway",
+    "topic": "the road",
+    "explanation_nb": "Starter ved skilt 502. Stans er forbudt.",
+    "explanation_en": "Starts at sign 502. Stopping is not allowed.",
+    "source": "Skiltforskriften § 12; Trafikkreglene § 17"
+  },
+  {
+    "id": 17,
+    "term_nb": "motortrafikkveg",
+    "term_en": "expressway (motor-traffic road)",
+    "variant_en": "",
+    "topic": "the road",
+    "explanation_nb": "Starter ved skilt 503. Ligner motorveg, men har lavere standard. Stans er forbudt.",
+    "explanation_en": "Starts at sign 503. Like a motorway but built to a lower standard. Stopping is not allowed.",
+    "source": "Skiltforskriften § 12; Trafikkreglene § 17"
+  },
+  {
+    "id": 18,
+    "term_nb": "planovergang",
+    "term_en": "level crossing",
+    "variant_en": "railroad crossing",
+    "topic": "the road",
+    "explanation_nb": "Der veg og bane krysser i samme plan. Stans er forbudt nærmere enn 5 meter.",
+    "explanation_en": "Where road and railway cross at the same level. No stopping within 5 metres.",
+    "source": "Trafikkreglene §§ 1 and 17"
+  },
+  {
+    "id": 19,
+    "term_nb": "fareskilt",
+    "term_en": "warning sign",
+    "variant_en": "",
+    "topic": "signs",
+    "explanation_nb": "Varsler om fare. Vanligvis en trekant med rød bord og hvit bunn; gul bunn kan brukes midlertidig ved vegarbeid.",
+    "explanation_en": "Warns of danger. Usually a triangle with a red border and white background; yellow may be used temporarily at road works.",
+    "source": "Skiltforskriften § 3"
+  },
+  {
+    "id": 20,
+    "term_nb": "forbudsskilt",
+    "term_en": "prohibitory sign",
+    "variant_en": "",
+    "topic": "signs",
+    "explanation_nb": "Angir et forbud. De fleste er runde med rød bord.",
+    "explanation_en": "States something that is forbidden. Most are round with a red border.",
+    "source": "Skiltforskriften § 7"
+  },
+  {
+    "id": 21,
+    "term_nb": "påbudsskilt",
+    "term_en": "mandatory sign",
+    "variant_en": "",
+    "topic": "signs",
+    "explanation_nb": "Angir et påbud. Rundt og blått.",
+    "explanation_en": "States something you must do. Round and blue.",
+    "source": "Skiltforskriften § 9"
+  },
+  {
+    "id": 22,
+    "term_nb": "opplysningsskilt",
+    "term_en": "information sign",
+    "variant_en": "",
+    "topic": "signs",
+    "explanation_nb": "Angir at særlige regler gjelder eller slutter å gjelde. De fleste er firkantede og blå.",
+    "explanation_en": "Shows that special rules start or stop applying. Most are rectangular and blue.",
+    "source": "Skiltforskriften § 11"
+  },
+  {
+    "id": 23,
+    "term_nb": "underskilt",
+    "term_en": "supplementary plate",
+    "variant_en": "",
+    "topic": "signs",
+    "explanation_nb": "Utfyller eller begrenser hovedskiltet, og gjelder bare sammen med det.",
+    "explanation_en": "Adds to or limits the main sign, and is valid only together with it.",
+    "source": "Skiltforskriften § 17"
+  },
+  {
+    "id": 24,
+    "term_nb": "utrykningskjøretøy",
+    "term_en": "emergency vehicle",
+    "variant_en": "",
+    "topic": "road users",
+    "explanation_nb": "Du skal gi fri veg når det varsler med blinkende blått lys – også uten sirene.",
+    "explanation_en": "You must clear the way when it shows flashing blue lights, even without a siren.",
+    "source": "Trafikkreglene § 10"
+  },
+  {
+    "id": 25,
+    "term_nb": "sporvogn",
+    "term_en": "tram",
+    "variant_en": "streetcar",
+    "topic": "road users",
+    "explanation_nb": "Du skal gi fri veg for den, og stanse om nødvendig.",
+    "explanation_en": "You must clear the way for it, and stop if necessary.",
+    "source": "Trafikkreglene § 10"
+  }
+]
